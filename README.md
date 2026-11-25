@@ -80,3 +80,8 @@ Source extraction inventory (Git blob SHA-1 at f70d495e952c952ccc87a390194dd1621
 | [RootContract.lean](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/RootContract.lean) | `a5d49634bcb8466faaea307d62ff9a73056028ff` | `tailSpacetime`, `ClassicalTail`, `HasSmoothTail`, `TailEnergyEquality`, `UniqueFuture`, `QuasiFeffermanBStatement` |
 
 Expected environment: Lean 4.33.0, Mathlib db584cd6d46c92f209a44c0f1c829460d327499d, exact dependency manifest inherited from the pinned upstream foundation. Provider Mathlib cache profile is experimental with admission disabled; branch-bound assignment manager is not implemented/verified. Runtime proof acquisition is BLOCKED until an authorized compatible Netcup lease and finalization path exist. Extraction rights/provenance require review before redistribution beyond this private workspace. No local Lean, Lake, kernel audit or GitHub CI Lean build.
+
+
+## ROOT assembly preparation
+
+See [root assembly plan](root_assembly/QFB_ROOT_PLAN.json) and [static assembler](root_assembly/README.md). The selected destination is this exact extraction branch, with final identity path `extraction_sieve/QUASI_FEFFERMAN_B/QUASI_FEFFERMAN_B.lean` reserved for authenticated Netcup ROOT_SNAP delivery. Historical evidence is retained; the new plan is not a root proof or a live assignment. The current v6 Mathlib-free profile is incompatible with the required pinned Mathlib foundation. No provider pin adoption or evidence promotion.

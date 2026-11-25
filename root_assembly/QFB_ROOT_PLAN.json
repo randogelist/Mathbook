@@ -1,0 +1,857 @@
+{
+  "schema": "mathbook-qfb-root-assembly-plan-v1",
+  "status": "SOURCE_CANDIDATE_PLAN_NOT_CERTIFIED",
+  "construction_mode": "ROOT",
+  "root_id": "QUASI_FEFFERMAN_B",
+  "designated_root_declaration": "QuasiFeffermanB.QUASI_FEFFERMAN_B_COMPOSED",
+  "expected_type_display": "QuasiFeffermanB.QuasiFeffermanBStatement",
+  "original_root_git_blob": "8bf4efb677134ecf1fad0e8b23b55ea0df1ed4e2",
+  "original_root_module": "QuasiFeffermanB.Endpoints.Root",
+  "source": {
+    "repository": "randogelist/Methlib",
+    "commit": "f70d495e952c952ccc87a390194dd1621643a233",
+    "tree": "0c9ce1a3ff6397b283a17100aecb87191b2bd20d",
+    "gitlink": "submodule",
+    "preload_plan_path": "Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/preload-plan.json",
+    "preload_plan_git_blob": "7b2e5f36cf2ecd42ab2e04c9081d4513905af27d"
+  },
+  "historical_evidence": {
+    "run_id": "43535278019",
+    "source_commit": "f70d495e952c952ccc87a390194dd1621643a233",
+    "selected_qfb_modules": 74,
+    "exact_audited_declarations": 409,
+    "classification": "HISTORICAL_UPSTREAM_ONLY"
+  },
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib_revision": "db584cd6d46c92f209a44c0f1c829460d327499d",
+    "dependency_manifest_path": "regularity-B-assembly/Singular-Axiomatic-closure/lake-manifest.json",
+    "dependency_manifest_git_blob": "5f6664136213061c7fba9bcbaddff77f8039629f",
+    "packages": [
+      {
+        "name": "mathlib",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "revision": "db584cd6d46c92f209a44c0f1c829460d327499d"
+      },
+      {
+        "name": "plausible",
+        "repository": "https://github.com/leanprover-community/plausible",
+        "revision": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb"
+      },
+      {
+        "name": "LeanSearchClient",
+        "repository": "https://github.com/leanprover-community/LeanSearchClient",
+        "revision": "5f4d51b81cbd3f6b32b156bfad9056621a040404"
+      },
+      {
+        "name": "importGraph",
+        "repository": "https://github.com/leanprover-community/import-graph",
+        "revision": "16f02aa7642864af59f1ff0e384a015994db9118"
+      },
+      {
+        "name": "proofwidgets",
+        "repository": "https://github.com/leanprover-community/ProofWidgets4",
+        "revision": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957"
+      },
+      {
+        "name": "aesop",
+        "repository": "https://github.com/leanprover-community/aesop",
+        "revision": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e"
+      },
+      {
+        "name": "Qq",
+        "repository": "https://github.com/leanprover-community/quote4",
+        "revision": "92c15be17b7caf78c2ad767ec40f89052d908d81"
+      },
+      {
+        "name": "batteries",
+        "repository": "https://github.com/leanprover-community/batteries",
+        "revision": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d"
+      },
+      {
+        "name": "Cli",
+        "repository": "https://github.com/leanprover/lean4-cli",
+        "revision": "6130a47896ce867c6a4a55373441e59e565bad0f"
+      }
+    ],
+    "profile_required": "MATHLIB_ENABLED_PINNED_CACHE",
+    "current_v6_profile_compatible": false
+  },
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "qfb_modules": [
+    {
+      "module": "QuasiFeffermanB.CaloricMultiplier",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricMultiplier.lean",
+      "git_blob_sha": "acb4039e80e019e7ec532b61e7c2ad54659a3a44",
+      "bytes": 5974
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricFourierBridge",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricFourierBridge.lean",
+      "git_blob_sha": "32577fadccb7f9c7386e4924a50cfee63807acab",
+      "bytes": 5307
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricFrequencyGeometry",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricFrequencyGeometry.lean",
+      "git_blob_sha": "09aba1cd1e04bc7c012156c4f6cb6e1102d1eba9",
+      "bytes": 5991
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricFourierEstimate",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricFourierEstimate.lean",
+      "git_blob_sha": "3c3460b9cb2634653cff328ae24aac027dc22eaf",
+      "bytes": 2304
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricBarrier",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricBarrier.lean",
+      "git_blob_sha": "383fdbd01a0a663ffda6ead4d810beb7dfc284b8",
+      "bytes": 4269
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricConvolution",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricConvolution.lean",
+      "git_blob_sha": "4255210201d84d9241e9e2562ae349c5c65aa4e8",
+      "bytes": 7807
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricFiniteNorm",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricFiniteNorm.lean",
+      "git_blob_sha": "5a70911fd63126c1f35c5f116826640e236f9623",
+      "bytes": 6268
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricBootstrap",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricBootstrap.lean",
+      "git_blob_sha": "ef08ecdfc5027cfd3a473671e5d87c13174b6cd4",
+      "bytes": 4838
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricConstants",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricConstants.lean",
+      "git_blob_sha": "19cbbc0cc76ce2520777d661167822fcf888b66e",
+      "bytes": 3124
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricGalerkinBudget",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricGalerkinBudget.lean",
+      "git_blob_sha": "5b5a0706decd5b04d5dbaf2bcf8ad8f2c0d437bc",
+      "bytes": 5874
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricKernel",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricKernel.lean",
+      "git_blob_sha": "2652e6c07dd169283f9a0b5fae1efd794ddfa259",
+      "bytes": 6320
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricEnstrophy",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricEnstrophy.lean",
+      "git_blob_sha": "6e520d419aab4629a9c4c939d7279b9060c7229f",
+      "bytes": 4782
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricPhysicalControl",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricPhysicalControl.lean",
+      "git_blob_sha": "8778f40a4df7088e910cb46850369fd2014ad416",
+      "bytes": 8510
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricGalerkinMajorant",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricGalerkinMajorant.lean",
+      "git_blob_sha": "4a1572558a82dc9566d497aa301097603513bbef",
+      "bytes": 11069
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricAdmission",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricAdmission.lean",
+      "git_blob_sha": "318aa0ced774b3744ea2876669b54b7dec0bb441",
+      "bytes": 3140
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricSmoothing",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricSmoothing.lean",
+      "git_blob_sha": "ab23ebef05bcaa541826635e4915200a1e8518bf",
+      "bytes": 5354
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricH2",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricH2.lean",
+      "git_blob_sha": "7a6093d88d57275077df5c535c38a5d1e5c73c63",
+      "bytes": 3440
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricCompactness",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricCompactness.lean",
+      "git_blob_sha": "7e8842d1a4755fd8d6874c2decad9eed7735a690",
+      "bytes": 7764
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricFlowControl",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricFlowControl.lean",
+      "git_blob_sha": "0c22921d933624faf547f6e30d711658a1d5d118",
+      "bytes": 8145
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricH1Regularity",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricH1Regularity.lean",
+      "git_blob_sha": "70b0ca3faaa4483771a38b53651df9859908b307",
+      "bytes": 5611
+    },
+    {
+      "module": "QuasiFeffermanB.FourierEnergy",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/FourierEnergy.lean",
+      "git_blob_sha": "9a7848c34b86757ddf0dd76e3fc8912121b61f07",
+      "bytes": 14986
+    },
+    {
+      "module": "QuasiFeffermanB.Semantics",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/Semantics.lean",
+      "git_blob_sha": "166b85ab4a1f85273348ae599abfb219eae4381d",
+      "bytes": 1840
+    },
+    {
+      "module": "QuasiFeffermanB.MeanPreservation",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/MeanPreservation.lean",
+      "git_blob_sha": "c24036ea0929b95f6a4dfe6624578232e05cba2d",
+      "bytes": 3864
+    },
+    {
+      "module": "QuasiFeffermanB.SpatialAdmission",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/SpatialAdmission.lean",
+      "git_blob_sha": "7bc3473b7fd4e061db7dd4bf4cd0cc62e0475206",
+      "bytes": 10310
+    },
+    {
+      "module": "QuasiFeffermanB.PhysicalFourierL2",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/PhysicalFourierL2.lean",
+      "git_blob_sha": "3028fe73774cfdf49738a14886dfb1e70531c1d0",
+      "bytes": 21076
+    },
+    {
+      "module": "QuasiFeffermanB.PhysicalH1Admission",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/PhysicalH1Admission.lean",
+      "git_blob_sha": "953e35a8f449c76c8a8e069c249fd845b9d8461b",
+      "bytes": 4856
+    },
+    {
+      "module": "QuasiFeffermanB.RegularReference",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/RegularReference.lean",
+      "git_blob_sha": "918fdf6ca8b7f8a1e7438b16042df6e162877ba4",
+      "bytes": 1202
+    },
+    {
+      "module": "QuasiFeffermanB.ExactAdmission",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/ExactAdmission.lean",
+      "git_blob_sha": "5f937a5b457b8cddef616a3b910d5a43fd2a79f3",
+      "bytes": 2769
+    },
+    {
+      "module": "QuasiFeffermanB.ThetaGaussian",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/ThetaGaussian.lean",
+      "git_blob_sha": "0deca082f9f5599e82dd2943ad3031e400f82c07",
+      "bytes": 7155
+    },
+    {
+      "module": "QuasiFeffermanB.ThetaLattice",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/ThetaLattice.lean",
+      "git_blob_sha": "a505c2487f030a5ea876aa980727d5e60e76f0ca",
+      "bytes": 4574
+    },
+    {
+      "module": "QuasiFeffermanB.ThetaResolvent",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/ThetaResolvent.lean",
+      "git_blob_sha": "6f047a21ef3e5fba6ba1e530a6a525ee38028dd1",
+      "bytes": 7312
+    },
+    {
+      "module": "QuasiFeffermanB.ThetaSchur",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/ThetaSchur.lean",
+      "git_blob_sha": "cd82c09c7c31e247d74e2855c684be8c44682b0d",
+      "bytes": 6469
+    },
+    {
+      "module": "QuasiFeffermanB.FiniteCaloricSchur",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/FiniteCaloricSchur.lean",
+      "git_blob_sha": "2edacbcaee587cfca2a8cabe41cd5a24617eab53",
+      "bytes": 5613
+    },
+    {
+      "module": "QuasiFeffermanB.CaloricNumericalAdmission",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CaloricNumericalAdmission.lean",
+      "git_blob_sha": "793d2a630713592d15d2b19aa950929dc8c881f1",
+      "bytes": 2596
+    },
+    {
+      "module": "QuasiFeffermanB.Endpoints.CaloricBudget",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/CaloricBudget.lean",
+      "git_blob_sha": "37e0c59871d3a9ec1e6afd6f793ad288a93b58e8",
+      "bytes": 2366
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyGalerkinCompactness",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyGalerkinCompactness.lean",
+      "git_blob_sha": "41b8b45fc56722942af99d899aa7d0e336a629d8",
+      "bytes": 10496
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyTimeCompactness",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyTimeCompactness.lean",
+      "git_blob_sha": "efacec008f6605607f9ab17e2d1aa8a96e2601c2",
+      "bytes": 11835
+    },
+    {
+      "module": "QuasiFeffermanB.LHExistence",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/LHExistence.lean",
+      "git_blob_sha": "e0dbeb63038600156068887c79e68af2759f3005",
+      "bytes": 6128
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyLimitCompatibility",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyLimitCompatibility.lean",
+      "git_blob_sha": "1caf4216d6d8f3d10faaf14a96c6d24138ad65a1",
+      "bytes": 3034
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyDatumApproximation",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyDatumApproximation.lean",
+      "git_blob_sha": "8d90b3c8eb8285106922242e9e581d786bb11af6",
+      "bytes": 3396
+    },
+    {
+      "module": "QuasiFeffermanB.Endpoints.InitialCoefficients",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/InitialCoefficients.lean",
+      "git_blob_sha": "81931e3cc6df7f4e5a8c83430169e567a4a82c21",
+      "bytes": 1652
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyGlobalCoefficient",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyGlobalCoefficient.lean",
+      "git_blob_sha": "ad4d29df4d462fafcea549320dfd1e62ff6e4ce1",
+      "bytes": 8101
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyGlobalLimit",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyGlobalLimit.lean",
+      "git_blob_sha": "b498338fcc1d68db56d1dda905cd1b9e5617b881",
+      "bytes": 8252
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyH1Realization",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyH1Realization.lean",
+      "git_blob_sha": "29a6040d2197c324759f91d0106ba7195e77261c",
+      "bytes": 14413
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyGlobalPhysical",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyGlobalPhysical.lean",
+      "git_blob_sha": "9f13203c8c04c05ab09dec7d6bda4be358ed0d25",
+      "bytes": 5217
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyLimitEnergy",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyLimitEnergy.lean",
+      "git_blob_sha": "d3bc3203ca9279990e65b144d3b5faafed00d0f3",
+      "bytes": 9342
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyPeriodicRepresentative",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyPeriodicRepresentative.lean",
+      "git_blob_sha": "dd9e538376516ab0ab1e5e10c07172a4373cc336",
+      "bytes": 7032
+    },
+    {
+      "module": "QuasiFeffermanB.Endpoints.LimitEnergy",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/LimitEnergy.lean",
+      "git_blob_sha": "2ffa967a0957c5bb64573187ca0381efa688ee47",
+      "bytes": 9913
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyFiniteWeakPairing",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyFiniteWeakPairing.lean",
+      "git_blob_sha": "d83c02045b178883d843f40715a3145b902a5034",
+      "bytes": 4635
+    },
+    {
+      "module": "QuasiFeffermanB.Endpoints.FiniteTimeTest",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/FiniteTimeTest.lean",
+      "git_blob_sha": "0db1b18b30f07c97a51ed3b1db1d22a64821a3a4",
+      "bytes": 16481
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyTestDecay",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyTestDecay.lean",
+      "git_blob_sha": "d754c05fa1378eb9596495631065e8644b259c39",
+      "bytes": 4537
+    },
+    {
+      "module": "QuasiFeffermanB.Endpoints.TestProjection",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/TestProjection.lean",
+      "git_blob_sha": "c7bda4c3d3cf1e81110990affff34035cf79c926",
+      "bytes": 12577
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyWeakContinuity",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyWeakContinuity.lean",
+      "git_blob_sha": "642451fc1a79f59ad51272859414a858bdb09e11",
+      "bytes": 6459
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyPhysicalContinuity",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyPhysicalContinuity.lean",
+      "git_blob_sha": "4c584fb67e308a379cbd0febd510913662d9bd52",
+      "bytes": 2626
+    },
+    {
+      "module": "QuasiFeffermanB.Endpoints.WeakH0Limit",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/WeakH0Limit.lean",
+      "git_blob_sha": "3e05677701518a5aa72740c6f424d8c52af8c058",
+      "bytes": 9737
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyTransportContinuity",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyTransportContinuity.lean",
+      "git_blob_sha": "de6fcbc9885f3c35b6f0d41bceb3384163f3ad6a",
+      "bytes": 3924
+    },
+    {
+      "module": "QuasiFeffermanB.Endpoints.PhysicalMomentum",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/PhysicalMomentum.lean",
+      "git_blob_sha": "4701b7af36403dc9de3e0a70d2ce280120b83ebf",
+      "bytes": 26917
+    },
+    {
+      "module": "QuasiFeffermanB.EnergyPhysicalTrace",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/EnergyPhysicalTrace.lean",
+      "git_blob_sha": "89d2f5ed419d9e8fb71ed14437b27e2b635f2631",
+      "bytes": 3336
+    },
+    {
+      "module": "QuasiFeffermanB.Endpoints.LerayHopfExistence",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/LerayHopfExistence.lean",
+      "git_blob_sha": "c7d23b2bafc8ee8b78b648565806b6c6797c0722",
+      "bytes": 7264
+    },
+    {
+      "module": "QuasiFeffermanB.LHEnergy",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/LHEnergy.lean",
+      "git_blob_sha": "032f2a56d9db268d6929999a80cbe7e731b888ef",
+      "bytes": 1160
+    },
+    {
+      "module": "QuasiFeffermanB.CriticalTimeBudget",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/CriticalTimeBudget.lean",
+      "git_blob_sha": "1d02c36c3f5743087687f50546c6e5829b26272e",
+      "bytes": 6507
+    },
+    {
+      "module": "QuasiFeffermanB.GoodTime",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/GoodTime.lean",
+      "git_blob_sha": "628486116b7120e5e66cfcfcae08693b7516933b",
+      "bytes": 5011
+    },
+    {
+      "module": "QuasiFeffermanB.RootContract",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/RootContract.lean",
+      "git_blob_sha": "a5d49634bcb8466faaea307d62ff9a73056028ff",
+      "bytes": 2891
+    },
+    {
+      "module": "QuasiFeffermanB.TailRegularity",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/TailRegularity.lean",
+      "git_blob_sha": "2dc3180937e474976b3616dc580a6caac3f5ebac",
+      "bytes": 3878
+    },
+    {
+      "module": "QuasiFeffermanB.Cutoff",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/Cutoff.lean",
+      "git_blob_sha": "1bf67974a8766b9482e9f97a2439ce8378f618a4",
+      "bytes": 1071
+    },
+    {
+      "module": "QuasiFeffermanB.TimeTranslate",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/TimeTranslate.lean",
+      "git_blob_sha": "6417b89a2008f3af626819381a31d5c92fb58cd6",
+      "bytes": 9028
+    },
+    {
+      "module": "QuasiFeffermanB.LHRestart",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/LHRestart.lean",
+      "git_blob_sha": "6a378982ec50a92a7ea0208e0bc5fba69890e1a5",
+      "bytes": 14773
+    },
+    {
+      "module": "QuasiFeffermanB.ZeroData",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/ZeroData.lean",
+      "git_blob_sha": "76164c187f4c79527b157b5fc79d3bb28b7e7c7b",
+      "bytes": 1732
+    },
+    {
+      "module": "QuasiFeffermanB.SafeCutoff",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/SafeCutoff.lean",
+      "git_blob_sha": "3ff7382806924923e3e4ccf748ea2792b73fbc3d",
+      "bytes": 2145
+    },
+    {
+      "module": "QuasiFeffermanB.TailEnergy",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/TailEnergy.lean",
+      "git_blob_sha": "5327e0fbe7c11d0626ce1a3a745d4b549bfdddae",
+      "bytes": 10148
+    },
+    {
+      "module": "QuasiFeffermanB.TailUniqueness",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/TailUniqueness.lean",
+      "git_blob_sha": "e563982c6b2d6658646b91b49891d813f5eb7d4b",
+      "bytes": 8658
+    },
+    {
+      "module": "QuasiFeffermanB.RootAssembly",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/RootAssembly.lean",
+      "git_blob_sha": "d0eb352fedc3ac2e6acd288a34069cb9b9e08044",
+      "bytes": 3453
+    },
+    {
+      "module": "QuasiFeffermanB.TailChain",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/TailChain.lean",
+      "git_blob_sha": "95c058429adcf81d81c932b72e66005f3c4fb757",
+      "bytes": 2216
+    },
+    {
+      "module": "QuasiFeffermanB.Endpoints.Root",
+      "path": "Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/Root.lean",
+      "git_blob_sha": "8bf4efb677134ecf1fad0e8b23b55ea0df1ed4e2",
+      "bytes": 588
+    }
+  ],
+  "direct_singularclosure_imports": [
+    {
+      "module": "SingularClosure.CountableCompactExtraction",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CountableCompactExtraction.lean",
+      "git_blob_sha": "df87b0c6de9fc4fbb11b0ae148296e69109334ae",
+      "bytes": 2690
+    },
+    {
+      "module": "SingularClosure.CriticalClassicalWeakMomentum",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalClassicalWeakMomentum.lean",
+      "git_blob_sha": "ab5f953e6eb4974b0a66fcd7a3093d6fd3eb7549",
+      "bytes": 14050
+    },
+    {
+      "module": "SingularClosure.CriticalCubeL2",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalCubeL2.lean",
+      "git_blob_sha": "8440a32efc9537b7e4b3c450b60f0f4c9dd8c7b7",
+      "bytes": 10890
+    },
+    {
+      "module": "SingularClosure.CriticalFourierInterpolation",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalFourierInterpolation.lean",
+      "git_blob_sha": "4a1fc993f231930a3c6bf71b6e9a38b3e9e9fc4b",
+      "bytes": 5649
+    },
+    {
+      "module": "SingularClosure.CriticalGalerkin",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalGalerkin.lean",
+      "git_blob_sha": "b2aa366cdfaadeb48b369da21267f2d9f9d4351f",
+      "bytes": 8033
+    },
+    {
+      "module": "SingularClosure.CriticalGalerkinTrajectory",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalGalerkinTrajectory.lean",
+      "git_blob_sha": "718d14fbb86f42a5e9c09d06944211f26ecd7dc8",
+      "bytes": 5900
+    },
+    {
+      "module": "SingularClosure.CriticalGradientEnergyBound",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalGradientEnergyBound.lean",
+      "git_blob_sha": "7e551c81ee2d6322b6e60171b48daeed0131fe1e",
+      "bytes": 6390
+    },
+    {
+      "module": "SingularClosure.CriticalInitialEnergy",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalInitialEnergy.lean",
+      "git_blob_sha": "1e7f0a3b8bee7d59afaecc3bf102e0887c4e495c",
+      "bytes": 2826
+    },
+    {
+      "module": "SingularClosure.CriticalInitialPhysicalFourier",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalInitialPhysicalFourier.lean",
+      "git_blob_sha": "5a7a73a118912de70a3f732484e27766570dd7b7",
+      "bytes": 8668
+    },
+    {
+      "module": "SingularClosure.CriticalLerayHopf",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalLerayHopf.lean",
+      "git_blob_sha": "d64e5ae5824c771bed9f6dcad8750a0fa53408c6",
+      "bytes": 3691
+    },
+    {
+      "module": "SingularClosure.CriticalLimit",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalLimit.lean",
+      "git_blob_sha": "7f3a9b5bee06caf8361da2bac79a3b3690efcbfd",
+      "bytes": 10112
+    },
+    {
+      "module": "SingularClosure.CriticalLimitFatou",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalLimitFatou.lean",
+      "git_blob_sha": "b34cdd8e83533e0f24a1a79083053b113e6e9f58",
+      "bytes": 9197
+    },
+    {
+      "module": "SingularClosure.CriticalLimitUniform",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalLimitUniform.lean",
+      "git_blob_sha": "2cf6280d0594febb4980f65cd1ea91e12f3264a3",
+      "bytes": 10430
+    },
+    {
+      "module": "SingularClosure.CriticalPhysicalH1",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalPhysicalH1.lean",
+      "git_blob_sha": "c93ba99c044fcb16667077932a35a327d6f2a6a6",
+      "bytes": 5391
+    },
+    {
+      "module": "SingularClosure.CriticalPositiveFlow",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalPositiveFlow.lean",
+      "git_blob_sha": "86610a36f504f0deb9aead60bfe36eb635bf6766",
+      "bytes": 6540
+    },
+    {
+      "module": "SingularClosure.CriticalPositiveLimit",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalPositiveLimit.lean",
+      "git_blob_sha": "3729545e808b5c4c418999cd73bf03ea89ff1405",
+      "bytes": 7862
+    },
+    {
+      "module": "SingularClosure.CriticalPositiveTimeHighOrder",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalPositiveTimeHighOrder.lean",
+      "git_blob_sha": "fb18c2f1dd47bb3cf30a93f2dba218670ecfeced",
+      "bytes": 8499
+    },
+    {
+      "module": "SingularClosure.CriticalPositiveTimeSeed",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalPositiveTimeSeed.lean",
+      "git_blob_sha": "0e657400501c47141739d6767278062d95811da1",
+      "bytes": 6333
+    },
+    {
+      "module": "SingularClosure.CriticalRegularityContracts",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalRegularityContracts.lean",
+      "git_blob_sha": "b683f90c6973d6a9f7142364add3f4193fdaec80",
+      "bytes": 1903
+    },
+    {
+      "module": "SingularClosure.CriticalSerrinTime",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalSerrinTime.lean",
+      "git_blob_sha": "217b8ac93f73721ff56398d887754012e5b7eb12",
+      "bytes": 6948
+    },
+    {
+      "module": "SingularClosure.CriticalSerrinUniqueness",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalSerrinUniqueness.lean",
+      "git_blob_sha": "e3de222dc4c43fa6cfbf62a1dfd10cde70d5e4f9",
+      "bytes": 9451
+    },
+    {
+      "module": "SingularClosure.CriticalSmoothEnergy",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalSmoothEnergy.lean",
+      "git_blob_sha": "0c4a9ca63cace30e34e87b87f78676694779f729",
+      "bytes": 12861
+    },
+    {
+      "module": "SingularClosure.CriticalSmoothParseval",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalSmoothParseval.lean",
+      "git_blob_sha": "652aecb480b731f0ce6d14f52a6836d555f42dc1",
+      "bytes": 6665
+    },
+    {
+      "module": "SingularClosure.CriticalSpaces",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalSpaces.lean",
+      "git_blob_sha": "80cc6cf7b45829279cb61a6a393583a29180212b",
+      "bytes": 11523
+    },
+    {
+      "module": "SingularClosure.CriticalSpacesCutoff",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalSpacesCutoff.lean",
+      "git_blob_sha": "24fcb2ea43e9fa1ac92144d210963c38f8e18b44",
+      "bytes": 9447
+    },
+    {
+      "module": "SingularClosure.CriticalTrace",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalTrace.lean",
+      "git_blob_sha": "e100bdd67a562b6bdf0c79406f65d9235d11caf7",
+      "bytes": 5988
+    },
+    {
+      "module": "SingularClosure.CriticalTraceClosure",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalTraceClosure.lean",
+      "git_blob_sha": "5815ede4cd944c27d9a594c6dfa51998580a55f6",
+      "bytes": 3474
+    },
+    {
+      "module": "SingularClosure.CriticalUniformBounds",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalUniformBounds.lean",
+      "git_blob_sha": "b8fb5aaf4c91185cc845666c64b8aa5b0c432e7e",
+      "bytes": 5432
+    },
+    {
+      "module": "SingularClosure.CriticalWeakGradient",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalWeakGradient.lean",
+      "git_blob_sha": "560f34d6cdf1bc9b17690f1533fec582f86e6c9b",
+      "bytes": 8736
+    },
+    {
+      "module": "SingularClosure.EnstrophyAbsorption",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/EnstrophyAbsorption.lean",
+      "git_blob_sha": "5e4b39947981922b908be2d675b3790d339aa8fe",
+      "bytes": 7783
+    },
+    {
+      "module": "SingularClosure.FourierLimitEquation",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/FourierLimitEquation.lean",
+      "git_blob_sha": "bc6f99a184f92e10cab8fbfc60395f76e0ecc6a5",
+      "bytes": 10411
+    },
+    {
+      "module": "SingularClosure.FourierSobolevOperators",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/FourierSobolevOperators.lean",
+      "git_blob_sha": "98bbd557c7014537ecb77d85475cd7b05c1cb1b5",
+      "bytes": 17375
+    },
+    {
+      "module": "SingularClosure.GalerkinEnergy",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/GalerkinEnergy.lean",
+      "git_blob_sha": "e6501bff17d1fa9aa48166e85a1ddfafc7c221ae",
+      "bytes": 10885
+    },
+    {
+      "module": "SingularClosure.GalerkinTimeDerivative",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/GalerkinTimeDerivative.lean",
+      "git_blob_sha": "1397ab6ec55b1553e6b7336fca1e16713dcc3363",
+      "bytes": 6758
+    },
+    {
+      "module": "SingularClosure.HighOrderEstimate",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/HighOrderEstimate.lean",
+      "git_blob_sha": "28a4bb0df0006c7d1f506fe51cefb517d41527de",
+      "bytes": 11777
+    },
+    {
+      "module": "SingularClosure.HighOrderProduct",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/HighOrderProduct.lean",
+      "git_blob_sha": "7227cbdc2c8970c8ccd667387369e4b38ed76ca5",
+      "bytes": 14306
+    },
+    {
+      "module": "SingularClosure.InitialCutoffBounds",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/InitialCutoffBounds.lean",
+      "git_blob_sha": "dadf69927b1858ab267cd1d1c5c629abdcf1dd33",
+      "bytes": 9827
+    },
+    {
+      "module": "SingularClosure.LerayPressure",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/LerayPressure.lean",
+      "git_blob_sha": "5bfcf093f2862b7490d7fef01792f5ab1499551b",
+      "bytes": 4327
+    },
+    {
+      "module": "SingularClosure.PeriodicFourierInjective",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/PeriodicFourierInjective.lean",
+      "git_blob_sha": "66acbb7c899060320f7aaf1d481ed1d28d41d9e6",
+      "bytes": 4441
+    },
+    {
+      "module": "SingularClosure.PeriodicPoincare",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/PeriodicPoincare.lean",
+      "git_blob_sha": "4a24fc413939247ffcbca5471004f9ff3de953b3",
+      "bytes": 4751
+    },
+    {
+      "module": "SingularClosure.SmoothDatumSobolev",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/SmoothDatumSobolev.lean",
+      "git_blob_sha": "c8e9c99280050ab80558cc2d05c491f5f9e400b9",
+      "bytes": 7380
+    },
+    {
+      "module": "SingularClosure.SmoothFourierLaplacian",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/SmoothFourierLaplacian.lean",
+      "git_blob_sha": "b91594915513b3dcd316baee8bd62f81a670ea29",
+      "bytes": 4281
+    },
+    {
+      "module": "SingularClosure.SobolevLimitInitial",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/SobolevLimitInitial.lean",
+      "git_blob_sha": "0ea8e0d8261ec7606f01b15dee49aad1643298db",
+      "bytes": 4645
+    },
+    {
+      "module": "SingularClosure.SobolevSmoothRealization",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/SobolevSmoothRealization.lean",
+      "git_blob_sha": "197414ab411a8c65a82b936e00e77322c33bf8a1",
+      "bytes": 12785
+    },
+    {
+      "module": "SingularClosure.SobolevTimeL2Compactness",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/SobolevTimeL2Compactness.lean",
+      "git_blob_sha": "d608ec066f1fe2714bec997146d5c20e569aa233",
+      "bytes": 7021
+    },
+    {
+      "module": "SingularClosure.StrongAccumulation",
+      "path": "regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/StrongAccumulation.lean",
+      "git_blob_sha": "ac2bc04f0c9b845b7017b947782fb3ac06d40061",
+      "bytes": 6200
+    }
+  ],
+  "foundation_closure_rule": "Recursively resolve all SingularClosure and QuasiFeffermanB imports at pinned source; inline all project-specific modules into one file, or report obstruction.",
+  "external_imports": [
+    "Mathlib",
+    "Mathlib.Analysis.InnerProductSpace.Adjoint",
+    "Mathlib.Analysis.InnerProductSpace.Basic",
+    "Mathlib.Analysis.Normed.Group.FunctionSeries",
+    "Mathlib.Analysis.SpecialFunctions.SmoothTransition",
+    "Mathlib.Dynamics.Ergodic.MeasurePreserving",
+    "Mathlib.MeasureTheory.Function.ConvergenceInMeasure",
+    "Mathlib.MeasureTheory.Function.Holder",
+    "Mathlib.MeasureTheory.Integral.Bochner.Set",
+    "Mathlib.MeasureTheory.Integral.DominatedConvergence",
+    "Mathlib.MeasureTheory.Measure.Lebesgue.Basic",
+    "Mathlib.MeasureTheory.Measure.Restrict",
+    "Mathlib.Tactic",
+    "Mathlib.Topology.Algebra.InfiniteSum.ENNReal",
+    "Mathlib.Topology.MetricSpace.Pseudo.Basic",
+    "Mathlib.Topology.UniformSpace.UniformConvergence"
+  ],
+  "delivery": {
+    "repository": "randogelist/Mathbook",
+    "repository_id": "1471642416",
+    "branch": "Methlib.QUASI_FEFFERMAN_B_extraction",
+    "source_commit_policy": "Netcup expected-head CAS only after exact ROOT_SNAP; no manual final source commit",
+    "authorized_proof_path_candidate": "extraction_sieve/QUASI_FEFFERMAN_B/QUASI_FEFFERMAN_B.lean",
+    "authorized_flag_path_candidate": ".spinal/UNCONDITIONAL.json",
+    "expected_head_resolution": "Resolve actual branch HEAD and tree after all preparation commits, at independently approved API assignment provisioning; no self-referential assignment commit.",
+    "artifact_destination": null,
+    "assignment_status": "NOT_PROVISIONED"
+  },
+  "provider": {
+    "reviewed_candidate_commit": "e1dc6dddf588b8b4e241c7442c42373e137fed63",
+    "existing_reference": "3220b73416daa7891a3001030b57f6c55738f13a",
+    "adopted_v6": false
+  },
+  "missing_runtime_evidence": [
+    "approved Mathlib-enabled ROOT profile and exact provider pin",
+    "licensed extraction scope",
+    "actual compiler and dependency-cache digests",
+    "canonical elaborated type and endpoint identity digests",
+    "approved axiom/premise/derivation/layout digests",
+    "approved artifact release and visibility",
+    "active authorized lease and principal",
+    "v6 manager/backend deployment",
+    "Netcup final certification and publication"
+  ],
+  "no_local_lean": true,
+  "no_ci_lean": true
+}

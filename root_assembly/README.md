@@ -1,0 +1,7 @@
+# QFB root assembly (prepared, not registered)
+
+The exact target is QuasiFeffermanB.QUASI_FEFFERMAN_B_COMPOSED : QuasiFeffermanB.QuasiFeffermanBStatement, not the three-premise QFB_FROM_LOCKED_ENDPOINTS in the previous working file.
+
+The pinned plan lists the historical root's 74 QFB modules and 46 direct SingularClosure imports, exact Git blobs and dependency revisions. The static assembler reads only the pinned Git objects and recursively resolves the project imports, emitting a single-file candidate and provenance report outside the repo. It does not import the original QFB proof module. Module-local/private-name/syntax differences require review; this is not a certified proof or a complete Lean parser. No execution of Lean or Lake is permitted locally. No final proof file is committed by GPT.
+
+The proposed ROOT assignment must bind Mathbook/Methlib.QUASI_FEFFERMAN_B_extraction, exact current head/tree after preparation, and the final path extraction_sieve/QUASI_FEFFERMAN_B/QUASI_FEFFERMAN_B.lean. The trusted Netcup exporter alone commits that final proof after the exact audited snap and publishes the immutable binary/archive. The candidate API does not yet accept Mathlib-enabled ROOT assignments. The existing v6 is Mathlib-free; do not relabel QFB as Mathlib-free. Production backend/lease, exact provider adoption, compatible cached foundation, artifact release and manager-side assignment authorization are required. No active lease, API assignment, compile or closure is claimed.
