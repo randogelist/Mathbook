@@ -1,0 +1,22 @@
+{
+  "schema": "mathbook-source-lock-v1",
+  "identity": "HVRPrimeDensityFinalRoot.theta_ratio_tendsto_one",
+  "source_repository": "randogelist/Methlib",
+  "source_branch": "pnt/mathlib-call-reduction-rc1",
+  "source_commit": "93df81b92d2ffcb8c03eab41bba1d8e189a6ea1d",
+  "source_tree": "a24a23dff946376630a083dcbf268e19bb0ec14a",
+  "source_root_path": "HILBERT-SUPERIORITY-PNT/HVR_PrimeDensity_FinalRoot.lean",
+  "source_root_blob": "1289dc95fff6e4897cc0d10cec29d96f92cedde2",
+  "source_inventory_manifest_path": "HILBERT-SUPERIORITY-PNT/branch_sources.sha256",
+  "source_inventory_manifest_sha256": "868cc33df1ca66854395aff89bc73832d188e9f747c4d915ed85a115fac8444d",
+  "source_workflow_path": ".github/workflows/hvr-pnt.yml",
+  "toolchain": "leanprover/lean4:v4.34.0-rc1",
+  "mathlib_repository": "leanprover-community/mathlib4",
+  "mathlib_commit": "fd9375dc1e3b113b2ddc599f4ebb59d11d4c60d0",
+  "dependency_mode": "CACHE_ONLY",
+  "provider_repository": "randogelist/workflows-paradise",
+  "provider_commit": "311d5609f3b3bc31024cc275308d38d3f58a1209",
+  "parent_observer_branch": "observer_Methlib",
+  "parent_observer_commit": "b344e076ffd5b1e744e6e481780c16ef2d91ccdd",
+  "extraction_branch": "Methlib.theta_ratio_tendsto_one_extraction"
+}

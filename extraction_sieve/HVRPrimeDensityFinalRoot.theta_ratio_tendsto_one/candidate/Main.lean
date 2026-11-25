@@ -1,0 +1,4 @@
+import Root
+
+#check MathbookSmallPNT.ROOT_theta_ratio_tendsto_one
+#print axioms MathbookSmallPNT.ROOT_theta_ratio_tendsto_one

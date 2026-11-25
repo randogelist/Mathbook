@@ -1,0 +1,67 @@
+{
+  "schema": "mathbook-root-endpoint-request-v1",
+  "request_id": "MATHBOOK-PNT-THETA-RATIO-ROOT-0001",
+  "construction_mode": "ROOT",
+  "root_id": "Methlib.theta_ratio_tendsto_one",
+  "target_endpoint": {
+    "source_declaration": "HVRPrimeDensityFinalRoot.theta_ratio_tendsto_one",
+    "designated_root_declaration": "MathbookSmallPNT.ROOT_theta_ratio_tendsto_one",
+    "exact_type_text": "Tendsto (fun x : ℝ => Chebyshev.theta x / x) atTop (𝓝 1)",
+    "exact_type_text_sha256": "7f287fcb84de4fa21616e18566ee99ce38ce9de036dd94514c1083fd48223be2",
+    "proof_path": "extraction_sieve/HVRPrimeDensityFinalRoot.theta_ratio_tendsto_one/candidate/Root.lean",
+    "entrypoint_path": "extraction_sieve/HVRPrimeDensityFinalRoot.theta_ratio_tendsto_one/candidate/Main.lean"
+  },
+  "source": {
+    "repository": "randogelist/Methlib",
+    "branch": "pnt/mathlib-call-reduction-rc1",
+    "commit": "93df81b92d2ffcb8c03eab41bba1d8e189a6ea1d",
+    "tree": "a24a23dff946376630a083dcbf268e19bb0ec14a",
+    "submodule_path": "submodule",
+    "package_path": "submodule/HILBERT-SUPERIORITY-PNT",
+    "inventory_manifest_sha256": "868cc33df1ca66854395aff89bc73832d188e9f747c4d915ed85a115fac8444d"
+  },
+  "destination": {
+    "repository": "randogelist/Mathbook",
+    "repository_id": "1471642416",
+    "branch": "Methlib.theta_ratio_tendsto_one_extraction",
+    "parent_observer_branch": "observer_Methlib",
+    "parent_observer_commit": "b344e076ffd5b1e744e6e481780c16ef2d91ccdd"
+  },
+  "environment": {
+    "host": "v2202607376101477840",
+    "execution_scope": "NETCUP_ONLY",
+    "container_count": 1,
+    "toolchain": "leanprover/lean4:v4.34.0-rc1",
+    "mathlib_commit": "fd9375dc1e3b113b2ddc599f4ebb59d11d4c60d0",
+    "dependency_mode": "CACHE_ONLY",
+    "persistent_installation_required": true,
+    "pinned_image_digest_required": true,
+    "network_during_compile": "FORBIDDEN"
+  },
+  "compile_plan": {
+    "source_driver": "python3 HILBERT-SUPERIORITY-PNT/hvr_linux.py",
+    "adapter_entrypoint": "candidate/Main.lean",
+    "required_audits": [
+      "exact designated declaration elaboration",
+      "print axioms",
+      "source inventory verification",
+      "toolchain and Mathlib commit verification",
+      "one-container identity and image digest receipt"
+    ]
+  },
+  "provider": {
+    "repository": "randogelist/workflows-paradise",
+    "commit": "311d5609f3b3bc31024cc275308d38d3f58a1209",
+    "requested_api_profile": "ROOT",
+    "candidate_api_path": "ops/netcup-native-api/candidate-v6"
+  },
+  "submission": {
+    "state": "BLOCKED_NOT_SUBMITTED",
+    "blocking_reasons": [
+      "Pinned provider states candidate-v6 is not deployed and admission is disabled.",
+      "candidate-v6 requires Lean 4.33.0 and mathlib_free_required=true, but this root is locked to Lean 4.34.0-rc1 plus Mathlib fd9375dc.",
+      "No authenticated manager-issued assignment digest, lease, worker reservation, image digest, or live task receipt is available."
+    ],
+    "no_local_fallback": true
+  }
+}

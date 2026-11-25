@@ -1,0 +1,21 @@
+{
+  "schema": "mathbook-root-endpoint-request-state-v1",
+  "request_id": "MATHBOOK-PNT-THETA-RATIO-ROOT-0001",
+  "state": "PREPARED_BLOCKED",
+  "submitted_at": null,
+  "api_endpoint": null,
+  "task_id": null,
+  "task_token": null,
+  "container_id": null,
+  "container_count_observed": 0,
+  "netcup_work_pass": false,
+  "netcup_final_pass": false,
+  "published_binary": false,
+  "root_closed": false,
+  "evidence": [],
+  "obstruction": {
+    "kind": "PROVIDER_RUNTIME_UNAVAILABLE_OR_INCOMPATIBLE",
+    "candidate_retained": true,
+    "local_fallback_used": false
+  }
+}
