@@ -1,0 +1,3 @@
+[submodule "submodule"]
+	path = submodule
+	url = https://github.com/randogelist/Generalized-Dirichlet-L-Function-Hypothesis.git
