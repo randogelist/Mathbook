@@ -50,3 +50,33 @@ Target scope: the exact QFB root only. Assignments must bind exact bridge signat
 ## Extraction sieve
 
 See [extraction_sieve/README.md](extraction_sieve/README.md). No theorem is acquired by ingestion. Each accepted identity is one self-contained Lean file relative to an explicitly pinned foundation; no imports from the original submodule or other extracted identities. Require matching Netcup final compilation, exact type and axiom evidence and verified publication before admission.
+
+## Working endpoint candidate — QFB_ENDPOINT_CANDIDATE.lean
+
+[QFB_ENDPOINT_CANDIDATE.lean](QFB_ENDPOINT_CANDIDATE.lean) is a temporary working file outside the certified extraction sieve. It extracts 41 original declaration bodies from the exact pinned source in their original namespaces, replacing all project imports with `import Mathlib`. It contains the physical cube, literal differential operators, weak momentum and H1 closure, Leray–Hopf class, exact admissibility/cutoff and complete root proposition. Every included original declaration is retained textually; elaborated equivalence and independent compilation have not yet been checked. The original QFB proof is not imported or copied as an assertion.
+
+The new conditional composition `QuasiFeffermanB.QFB_FROM_LOCKED_ENDPOINTS` requires three explicit inputs:
+
+| Canonical interface candidate | Original trace / obligation |
+|---|---|
+| `QFBLHExistence` | Q01_LERAY_HOPF_EXISTENCE |
+| `QFBStrictTail` | Q04 fourth-power budget, Q07 good restart, exact H1 admission, weak–strong comparison and Q09/Q11/Q12 |
+| `QFBSafeCutoffBridge` | SAFE_CUTOFF_TAIL, including zero datum |
+
+Composition: `QFBLHExistence -> QFBStrictTail -> QFBSafeCutoffBridge -> QuasiFeffermanBStatement`. No input is silently discharged, and the exact final root theorem name is reserved for the acquired proof. Decompose each open input into canonical directed obligations where useful; all actual definitions are shared as the same source/ABI during reconstruction. Any final single-file export must inline all non-foundation dependencies and be independently certified. No certified identity has been admitted.
+
+Source extraction inventory (Git blob SHA-1 at f70d495e952c952ccc87a390194dd1621643a233):
+
+| Original source | Git blob | Retained declarations |
+|---|---|---|
+| [Contracts.lean](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/Contracts.lean) | `7d64a61a47bedb2bd7a2801641c5959178837f04` | `Vec`, `Field`, `Velocity`, `Pressure`, `unitVector`, `unitCube`, `SpatialPeriodic`, `spatialMean`, `MeanZero`, `PressureMeanZero`, `coordinateDerivative`, `divergence`, `gradient`, `laplacian`, `convection`, `timeDerivative` |
+| [FiniteParseval.lean](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/FiniteParseval.lean) | `d519f88b4af3e354c0af670e19db69bc3ec3724f` | `physicalEnergy` |
+| [SmoothSixOrthogonal.lean](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/SmoothSixOrthogonal.lean) | `cd18244b4f2fd27fb4b74d3dd062dce688218fbd` | `physicalFieldInner` |
+| [CriticalWeakMomentum.lean](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalWeakMomentum.lean) | `3350c5e99bc291e331d42ba01d622299dae550ba` | `CriticalPositiveSolenoidalTest`, `criticalWeakTransport`, `criticalWeakMomentumIntegrand`, `CriticalIntegratedWeakMomentum` |
+| [CriticalPhysicalH1.lean](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalPhysicalH1.lean) | `c93ba99c044fcb16667077932a35a327d6f2a6a6` | `CriticalPhysicalH1` |
+| [CriticalH1Algebra.lean](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalH1Algebra.lean) | `61f5144deaa634da88c7c7d6dde6213fc2e5eecf` | `criticalGradientEnergy` |
+| [CriticalLerayHopf.lean](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/regularity-B-assembly/Singular-Axiomatic-closure/SingularClosure/CriticalLerayHopf.lean) | `d64e5ae5824c771bed9f6dcad8750a0fa53408c6` | `CriticalPhysicalL2`, `criticalL2Representative`, `CriticalLerayHopf` |
+| [Semantics.lean](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/Semantics.lean) | `166b85ab4a1f85273348ae599abfb219eae4381d` | `EnergySigmaZero`, `EnergyDatum`, `WeakGradientTrajectory`, `LerayHopf`, `Shift`, `SameVelocity`, `cutoff`, `safeCutoff` |
+| [RootContract.lean](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/RootContract.lean) | `a5d49634bcb8466faaea307d62ff9a73056028ff` | `tailSpacetime`, `ClassicalTail`, `HasSmoothTail`, `TailEnergyEquality`, `UniqueFuture`, `QuasiFeffermanBStatement` |
+
+Expected environment: Lean 4.33.0, Mathlib db584cd6d46c92f209a44c0f1c829460d327499d, exact dependency manifest inherited from the pinned upstream foundation. Provider Mathlib cache profile is experimental with admission disabled; branch-bound assignment manager is not implemented/verified. Runtime proof acquisition is BLOCKED until an authorized compatible Netcup lease and finalization path exist. Extraction rights/provenance require review before redistribution beyond this private workspace. No local Lean, Lake, kernel audit or GitHub CI Lean build.
