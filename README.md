@@ -1,19 +1,19 @@
-# observer_Methlib
+# Methlib.QUASI_FEFFERMAN_B_extraction
 
 ## Original repository
 
 | Field | Exact source |
 |---|---|
 | Repository | [randogelist/Methlib](https://github.com/randogelist/Methlib) |
-| Observed source branch | `main` |
-| Pinned source commit | `4813604a46179c745b82f51bee51a186e9f4cc2d` |
-| Source tree | `0b63285ce2d17d36a1196a917a81c3be965d2a27` |
-| Lean source files observed | 2049 (static inventory, excluding standard vendored/cache paths and lakefile.lean) |
-| Licensing | Root-level LICENSE/COPYING not detected; extraction rights require review. |
+| Observed source branch | `QUASI-FEFFERMAN-B` |
+| Pinned source commit | `f70d495e952c952ccc87a390194dd1621643a233` |
+| Source tree | `0c9ce1a3ff6397b283a17100aecb87191b2bd20d` |
+| Original QFB build profile | Lean 4.33.0; historically audited 74-module QFB closure (plus foundation dependencies) |
+| Licensing | Extraction rights and source provenance require review before copying source. |
 | Toolchain/dependencies | Exact package locks to be reviewed before acquisition. |
 | Provider reference | [workflows-paradise @ 3220b73416daa7891a3001030b57f6c55738f13a](https://github.com/randogelist/workflows-paradise/tree/3220b73416daa7891a3001030b57f6c55738f13a) |
 
-The original is preserved as an exact Git submodule at `submodule/`. Upstream remains unchanged. This observer does not reserve a Leaner or certify proof.
+Dedicated theorem extraction branch descended from `observer_Methlib` at `b344e076ffd5b1e744e6e481780c16ef2d91ccdd`. The original submodule now pins the exact historically audited QFB commit. The observer and upstream remain unchanged. This is a prepared extraction target; no active Leaner reservation.
 
 ## Target endpoints to acquire
 
@@ -25,7 +25,7 @@ The original is preserved as an exact Git submodule at `submodule/`. Upstream re
 
 - Original branch: [QUASI-FEFFERMAN-B](https://github.com/randogelist/Methlib/tree/QUASI-FEFFERMAN-B/Quasi-Fefferman-B); observed head `96033dd69c994bec337a87369a6c27256e724980`.
 - Historical audited source: [exact commit f70d495e952c952ccc87a390194dd1621643a233](https://github.com/randogelist/Methlib/commit/f70d495e952c952ccc87a390194dd1621643a233). Use this immutable revision as the initial QFB reasoning trace.
-- The observer's original main gitlink is unchanged. QFB is absent from that pinned main tree; the exact additional source revision is recorded here, not silently substituted for main. Future submodule repinning requires explicit selection/review.
+- The dedicated extraction branch uses the audited QFB revision as its exact `submodule/` gitlink. The parent observer retains its original Methlib main pin. No floating update.
 - Root [declaration](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/Root.lean) and [statement](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/RootContract.lean) have the same Git blob identities at the audited commit and the observed branch tip; full current transitive closure equivalence has not been established.
 - [Historical run 43535278019](https://github.com/randogelist/Methlib/actions/runs/43535278019) completed successfully at the audited commit. [Archived verification](https://github.com/randogelist/Methlib/blob/96033dd69c994bec337a87369a6c27256e724980/Quasi-Fefferman-B/evidence/run-43535278019-verification.json) reports 74 passing QFB modules, 409 exact declaration audits, Lean 4.33.0, Mathlib `db584cd6d46c92f209a44c0f1c829460d327499d`, foundation `09dfe94a1ef150e21d09df3013fbe09002ef139c`. [Root axiom log](https://github.com/randogelist/Methlib/blob/96033dd69c994bec337a87369a6c27256e724980/Quasi-Fefferman-B/evidence/run-43535278019-exact/qfb/QuasiFeffermanB_Endpoints_Root-axioms.log) displays the exact root and only propext, Classical.choice, Quot.sound.
 - Evidence classification: observed historical source-bound proof report, not a fresh Netcup certification or Mathbook acquisition. Current migration requires compatible Mathlib-enabled foundation, independent final certification and publication. No claim of unconditional regularity before the cutoff.
@@ -43,9 +43,9 @@ Initial source-derived B-Tier graph (candidate decomposition, not new Lean proof
 5. [TAIL_REFERENCE_FROM_EXACT_ADMISSION and TAIL_CONCLUSIONS_FROM_EXACT_ADMISSION](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/RootAssembly.lean): apply restart, preserve mean zero, use weak–strong comparison, recover smooth tail, energy and unique future.
 6. [Q09, Q11, Q12, Q13 and conditional composition](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/TailChain.lean): strict tail results and safe closed cutoff. Combine the independently established existence endpoint and admission to obtain the [root theorem](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/Root.lean).
 
-Next observer work: exact declaration dependency closure and interface map; decide independently portable identities, preserve every mathematical premise; no source cutout enters the certified extraction sieve before matching Netcup evidence. No worker reservation or compiler invocation by this observer.
+Next extraction work: recover the exact transitive dependency graph and canonical endpoint interfaces, identify self-contained identities, and reconstruct the target's B-Tier chain before assigning individual bridge obligations. All project-specific dependencies must be internal to a single admitted Lean source file, relative to an explicitly authorized compatible foundation. Do not use the already-proved original QFB root as an imported premise to bypass reconstruction. No cutout is admitted without matching Netcup certification.
 
-Select the top-level endpoints and reconstruct coherent B-Tier chains from the original Lean trace before authorized theorem/bridge acquisition.
+Target scope: the exact QFB root only. Assignments must bind exact bridge signatures and this dedicated extraction project; distinct bridge reservations and their authorized publication destinations remain subject to the existing identity-lock protocol.
 
 ## Extraction sieve
 
