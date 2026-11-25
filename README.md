@@ -1,17 +1,30 @@
-# Mathbook
+# observer_evidence
 
-Private collection of independently reconstructed mathematical identities.
+## Original repository
 
-One dedicated `observer_<original-repository-name>` branch per eligible source repository. Each branch contains:
-- `submodule/`: exact Git submodule of the selected original revision (no floating tracking).
-- `README.md`: source pin, provenance, selected top-level acquisition targets and their B-Tier reconstruction status.
-- `extraction_sieve/README.md`: register of independently certified unconditional identities.
-- `extraction_sieve/<identity>/<identity>.lean`: one self-contained Lean source file per accepted identity, relative only to its explicitly locked foundation.
+| Field | Exact source |
+|---|---|
+| Repository | [randogelist/evidence](https://github.com/randogelist/evidence) |
+| Observed source branch | `archive/v028-coordinate-proof-candidate` |
+| Pinned source commit | `df65cc36f7699834b575050de5f50f2c06416eb6` |
+| Source tree | `b4993c7e412a65ca9cbd948be79ce90b811dca71` |
+| Lean source files observed | 152 (static inventory, excluding standard vendored/cache paths and lakefile.lean) |
+| Licensing | Root-level LICENSE/COPYING not detected; extraction rights require review. |
+| Toolchain/dependencies | Exact package locks to be reviewed before acquisition. |
+| Provider reference | [workflows-paradise @ 3220b73416daa7891a3001030b57f6c55738f13a](https://github.com/randogelist/workflows-paradise/tree/3220b73416daa7891a3001030b57f6c55738f13a) |
 
-Source ingestion is not certification. No extracted theorem or proof is presumed acquired. Original repositories are unmodified. Observers index/reason; separately authorized theorem/bridge branches and Netcup leases perform formal proof acquisition. No local Lean/Lake/kernel execution and no GitHub CI Lean compilation.
+**Initial source selection:** Broader observed source inventory selected; main has no observed Lean source. ci/zeta357-chain has a separate 10-file Lean inventory. This choice is a source-coverage decision, not a mathematical evidence promotion or permanent target decision.
 
-Workflow reference: [workflows-paradise @ 3220b73416daa7891a3001030b57f6c55738f13a](https://github.com/randogelist/workflows-paradise/tree/3220b73416daa7891a3001030b57f6c55738f13a), observed exact main snapshot. This bootstrap records the reference without changing any upstream provider pins.
+The original is preserved as an exact Git submodule at `submodule/`. Upstream remains unchanged. This observer does not reserve a Leaner or certify proof.
 
-## Observer catalog
+## Target endpoints to acquire
 
-Initialization in progress. Observer branches are counted as registered only after verifying the actual Git ref, 160000-mode gitlink, exact source commit, and branch README/register.
+| Endpoint | Original declaration / exact statement | B-Tier chain | Status |
+|---|---|---|---|
+| Not selected yet | — | — | OPEN_SELECTION |
+
+Select the top-level endpoints and reconstruct coherent B-Tier chains from the original Lean trace before authorized theorem/bridge acquisition.
+
+## Extraction sieve
+
+See [extraction_sieve/README.md](extraction_sieve/README.md). No theorem is acquired by ingestion. Each accepted identity is one self-contained Lean file relative to an explicitly pinned foundation; no imports from the original submodule or other extracted identities. Require matching Netcup final compilation, exact type and axiom evidence and verified publication before admission.
