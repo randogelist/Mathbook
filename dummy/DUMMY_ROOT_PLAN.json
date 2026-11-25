@@ -1,0 +1,27 @@
+{
+  "schema": "spinal-dummy-root-plan-v1",
+  "execution_tag": "DUMMY",
+  "construction_mode": "ROOT",
+  "root_id": "QFB_DUMMY",
+  "test_premise": "QuasiFeffermanB.QuasiFeffermanBStatement",
+  "expected_type_display": "QuasiFeffermanB.QuasiFeffermanBStatement → QuasiFeffermanB.QuasiFeffermanBStatement",
+  "designated_declaration": "QuasiFeffermanB.QUASI_FEFFERMAN_B_DUMMY",
+  "source_input": "dummy/QFB_DUMMY_INPUT.lean",
+  "delivery": {
+    "repository": "randogelist/Mathbook",
+    "repository_id": "1471642416",
+    "branch": "dummy/QFB-root-snap",
+    "proof_path": "dummy/delivery/QFB_DUMMY.lean",
+    "flag_path": ".spinal/DUMMY-CLOSURE.json",
+    "artifact_destination": null,
+    "expected_head": "resolve on registration"
+  },
+  "foundation": {
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "mathlib_revision": "db584cd6d46c92f209a44c0f1c829460d327499d"
+  },
+  "status": "PREPARED_NOT_REGISTERED",
+  "production_registry_admission": false,
+  "proof_evidence": false,
+  "canonical_extraction_branch_unchanged": true
+}
