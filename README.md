@@ -1,17 +1,28 @@
-# Mathbook
+# observer_QUASIQUASI-RIEMANN-HYPOTHESIS
 
-Private collection of independently reconstructed mathematical identities.
+## Original repository
 
-One dedicated `observer_<original-repository-name>` branch per eligible source repository. Each branch contains:
-- `submodule/`: exact Git submodule of the selected original revision (no floating tracking).
-- `README.md`: source pin, provenance, selected top-level acquisition targets and their B-Tier reconstruction status.
-- `extraction_sieve/README.md`: register of independently certified unconditional identities.
-- `extraction_sieve/<identity>/<identity>.lean`: one self-contained Lean source file per accepted identity, relative only to its explicitly locked foundation.
+| Field | Exact source |
+|---|---|
+| Repository | [randogelist/QUASIQUASI-RIEMANN-HYPOTHESIS](https://github.com/randogelist/QUASIQUASI-RIEMANN-HYPOTHESIS) |
+| Observed source branch | `main` |
+| Pinned source commit | `ae2d1401c94fa8d4c3c2d178d8a2965df0010718` |
+| Source tree | `55164b828dfb3ce55d04db35d02c2b95e37aa255` |
+| Lean source files observed | 683 (excluding standard vendored/cache paths and lakefile.lean) |
+| Licensing | Root-level LICENSE/COPYING not detected; provenance and extraction rights require review. |
+| Toolchain/dependency scope | Source preserved; exact package-level locks require inspection before acquisition. |
+| Provider reference | [workflows-paradise @ 3220b73416daa7891a3001030b57f6c55738f13a](https://github.com/randogelist/workflows-paradise/tree/3220b73416daa7891a3001030b57f6c55738f13a) |
 
-Source ingestion is not certification. No extracted theorem or proof is presumed acquired. Original repositories are unmodified. Observers index/reason; separately authorized theorem/bridge branches and Netcup leases perform formal proof acquisition. No local Lean/Lake/kernel execution and no GitHub CI Lean compilation.
+The exact original commit is mounted as the `submodule/` Git link. The upstream is unchanged. This is a static observer, not a compiler reservation or certification.
 
-Workflow reference: [workflows-paradise @ 3220b73416daa7891a3001030b57f6c55738f13a](https://github.com/randogelist/workflows-paradise/tree/3220b73416daa7891a3001030b57f6c55738f13a), observed exact main snapshot. This bootstrap records the reference without changing any upstream provider pins.
+## Target endpoints to acquire
 
-## Observer catalog
+| Endpoint | Original declaration / exact statement | B-Tier chain | Status |
+|---|---|---|---|
+| Not selected yet | — | — | OPEN_SELECTION |
 
-Initialization in progress. Observer branches are counted as registered only after verifying the actual Git ref, 160000-mode gitlink, exact source commit, and branch README/register.
+Selection and coherent B-Tier reconstruction precede authorized theorem/bridge branches. Source-level dependencies alone are not mathematical implications.
+
+## Extraction sieve
+
+See [extraction_sieve/README.md](extraction_sieve/README.md). No identities are acquired merely by ingestion. Raw extracted Lean sources must be self-contained relative to an explicitly locked foundation, with no imports from the original submodule or other extracted identities. Netcup-only independent exact-type and axiom verification plus matching publication evidence are required for admission.
