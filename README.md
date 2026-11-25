@@ -19,7 +19,31 @@ The original is preserved as an exact Git submodule at `submodule/`. Upstream re
 
 | Endpoint | Original declaration / exact statement | B-Tier chain | Status |
 |---|---|---|---|
-| Not selected yet | — | — | OPEN_SELECTION |
+| QFB — Quasi-Fefferman B | [`QuasiFeffermanB.QUASI_FEFFERMAN_B_COMPOSED : QuasiFeffermanB.QuasiFeffermanBStatement`](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/Root.lean) | Initial source-derived B-Tier graph below | SELECTED / ACQUISITION_OPEN |
+
+### QFB — original source and historical evidence
+
+- Original branch: [QUASI-FEFFERMAN-B](https://github.com/randogelist/Methlib/tree/QUASI-FEFFERMAN-B/Quasi-Fefferman-B); observed head `96033dd69c994bec337a87369a6c27256e724980`.
+- Historical audited source: [exact commit f70d495e952c952ccc87a390194dd1621643a233](https://github.com/randogelist/Methlib/commit/f70d495e952c952ccc87a390194dd1621643a233). Use this immutable revision as the initial QFB reasoning trace.
+- The observer's original main gitlink is unchanged. QFB is absent from that pinned main tree; the exact additional source revision is recorded here, not silently substituted for main. Future submodule repinning requires explicit selection/review.
+- Root [declaration](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/Root.lean) and [statement](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/RootContract.lean) have the same Git blob identities at the audited commit and the observed branch tip; full current transitive closure equivalence has not been established.
+- [Historical run 43535278019](https://github.com/randogelist/Methlib/actions/runs/43535278019) completed successfully at the audited commit. [Archived verification](https://github.com/randogelist/Methlib/blob/96033dd69c994bec337a87369a6c27256e724980/Quasi-Fefferman-B/evidence/run-43535278019-verification.json) reports 74 passing QFB modules, 409 exact declaration audits, Lean 4.33.0, Mathlib `db584cd6d46c92f209a44c0f1c829460d327499d`, foundation `09dfe94a1ef150e21d09df3013fbe09002ef139c`. [Root axiom log](https://github.com/randogelist/Methlib/blob/96033dd69c994bec337a87369a6c27256e724980/Quasi-Fefferman-B/evidence/run-43535278019-exact/qfb/QuasiFeffermanB_Endpoints_Root-axioms.log) displays the exact root and only propext, Classical.choice, Quot.sound.
+- Evidence classification: observed historical source-bound proof report, not a fresh Netcup certification or Mathbook acquisition. Current migration requires compatible Mathlib-enabled foundation, independent final certification and publication. No claim of unconditional regularity before the cutoff.
+
+### Exact endpoint and mathematical trace
+
+Original definitions: [Semantics](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/Semantics.lean), [RootContract](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/RootContract.lean).
+For viscosity nu > 0 and solenoidal mean-zero physical L2 datum a, the root asserts existence of a physical Leray–Hopf trajectory and the following for every such trajectory (including its original weak gradient): smooth tail from safeCutoff = 2 cutoff; for every delta strictly greater than cutoff, smooth velocity/pressure satisfying the periodic NSE, tail energy equality, and uniqueness of the future from the trace at delta. The cutoff is ||a||_2^4/(8 pi^2 nu^5). The zero datum includes the safe closed cutoff 0. It does not assert uniqueness of the entire initial weak history.
+
+Initial source-derived B-Tier graph (candidate decomposition, not new Lean proof):
+1. [Q01_LERAY_HOPF_EXISTENCE](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/LerayHopfExistence.lean): actual global physical weak solution from admissible datum; independent existence endpoint.
+2. [LH_FOURTH_POWER_BUDGET](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/CriticalTimeBudget.lean): fourth-power integrated H^(1/2) bound ||a||_2^4/(2 nu) on finite positive-time intervals.
+3. [LH_GOOD_SUBCRITICAL_TIME](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/GoodTime.lean): strict delta > cutoff gives a good restart time s in (0,delta), preserving the full-measure restart condition and squared H^(1/2) threshold < 2 pi nu^2.
+4. Independently, [SPECTRAL_H1_CALORIC_BUDGET and EXACT_H1_ADMISSION_UNCONDITIONAL](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/CaloricNumericalAdmission.lean) discharge the exact H1 restart admission via the Galerkin caloric bound. [RegularReference](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/RegularReference.lean) supplies a positive Sobolev flow, strong L2 trace, and Serrin L^4_t L^6_x integrability.
+5. [TAIL_REFERENCE_FROM_EXACT_ADMISSION and TAIL_CONCLUSIONS_FROM_EXACT_ADMISSION](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/RootAssembly.lean): apply restart, preserve mean zero, use weak–strong comparison, recover smooth tail, energy and unique future.
+6. [Q09, Q11, Q12, Q13 and conditional composition](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/TailChain.lean): strict tail results and safe closed cutoff. Combine the independently established existence endpoint and admission to obtain the [root theorem](https://github.com/randogelist/Methlib/blob/f70d495e952c952ccc87a390194dd1621643a233/Quasi-Fefferman-B/QuasiFeffermanB/Endpoints/Root.lean).
+
+Next observer work: exact declaration dependency closure and interface map; decide independently portable identities, preserve every mathematical premise; no source cutout enters the certified extraction sieve before matching Netcup evidence. No worker reservation or compiler invocation by this observer.
 
 Select the top-level endpoints and reconstruct coherent B-Tier chains from the original Lean trace before authorized theorem/bridge acquisition.
 
