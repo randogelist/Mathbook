@@ -1,0 +1,250 @@
+name: Branch-wide Lean line count
+
+on:
+  push:
+    branches:
+      - main
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: branch-wide-lean-line-count
+  cancel-in-progress: true
+
+jobs:
+  count:
+    name: Count tracked Lean lines across branches
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          fetch-tags: false
+
+      - name: Refresh every remote branch tip
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --force --prune --no-tags origin \
+            '+refs/heads/*:refs/remotes/origin/*'
+
+      - name: Count Lean files and physical lines
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 <<'PY'
+          from __future__ import annotations
+
+          import csv
+          import json
+          import os
+          import subprocess
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+
+          def git_bytes(*args: str) -> bytes:
+              return subprocess.check_output(["git", *args])
+
+
+          def git_text(*args: str) -> str:
+              return subprocess.check_output(
+                  ["git", *args],
+                  text=True,
+                  encoding="utf-8",
+              )
+
+
+          def physical_lines(data: bytes) -> int:
+              if not data:
+                  return 0
+              return data.count(b"\n") + (0 if data.endswith(b"\n") else 1)
+
+
+          refs: list[tuple[str, str, str]] = []
+          ref_output = git_text(
+              "for-each-ref",
+              "--format=%(refname:short)\t%(objectname)",
+              "refs/remotes/origin",
+          )
+          for line in ref_output.splitlines():
+              remote_ref, commit = line.split("\t", 1)
+              if remote_ref == "origin/HEAD":
+                  continue
+              prefix = "origin/"
+              if not remote_ref.startswith(prefix):
+                  raise RuntimeError(f"unexpected remote ref: {remote_ref}")
+              refs.append((remote_ref[len(prefix):], remote_ref, commit))
+
+          refs.sort(key=lambda item: item[0].casefold())
+          if not refs:
+              raise RuntimeError("no remote branches were discovered")
+
+          blob_line_cache: dict[str, int] = {}
+          rows: list[dict[str, object]] = []
+
+          for branch, remote_ref, commit in refs:
+              lean_files = 0
+              lean_lines = 0
+              extraction_files = 0
+              extraction_lines = 0
+              gitlinks = 0
+
+              tree = git_bytes("ls-tree", "-r", "-z", "--full-tree", commit)
+              for record in tree.split(b"\0"):
+                  if not record:
+                      continue
+                  metadata, path = record.split(b"\t", 1)
+                  mode, object_type, object_id = metadata.split(b" ", 2)
+
+                  if mode == b"160000" and object_type == b"commit":
+                      gitlinks += 1
+                      continue
+                  if object_type != b"blob" or not path.endswith(b".lean"):
+                      continue
+
+                  oid = object_id.decode("ascii")
+                  if oid not in blob_line_cache:
+                      blob_line_cache[oid] = physical_lines(
+                          git_bytes("cat-file", "blob", oid)
+                      )
+                  line_count = blob_line_cache[oid]
+
+                  lean_files += 1
+                  lean_lines += line_count
+                  if path.startswith(b"extraction_sieve/"):
+                      extraction_files += 1
+                      extraction_lines += line_count
+
+              rows.append(
+                  {
+                      "branch": branch,
+                      "commit": commit,
+                      "remote_ref": remote_ref,
+                      "lean_files": lean_files,
+                      "lean_lines": lean_lines,
+                      "extraction_sieve_files": extraction_files,
+                      "extraction_sieve_lines": extraction_lines,
+                      "gitlinks": gitlinks,
+                  }
+              )
+
+          aggregate = {
+              "branches": len(rows),
+              "branch_summed_lean_files": sum(int(row["lean_files"]) for row in rows),
+              "branch_summed_lean_lines": sum(int(row["lean_lines"]) for row in rows),
+              "branch_summed_extraction_sieve_files": sum(
+                  int(row["extraction_sieve_files"]) for row in rows
+              ),
+              "branch_summed_extraction_sieve_lines": sum(
+                  int(row["extraction_sieve_lines"]) for row in rows
+              ),
+              "unique_lean_blobs": len(blob_line_cache),
+              "unique_lean_blob_lines": sum(blob_line_cache.values()),
+              "gitlinks": sum(int(row["gitlinks"]) for row in rows),
+          }
+
+          report = {
+              "schema": "mathbook-branch-wide-lean-lines-v1",
+              "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+              "workflow_source_commit": os.environ.get("GITHUB_SHA", ""),
+              "line_definition": (
+                  "Physical lines in tracked .lean blobs owned by each Mathbook "
+                  "branch. Gitlink/submodule contents are not traversed."
+              ),
+              "aggregate": aggregate,
+              "branches": rows,
+          }
+
+          csv_path = Path("branch-wide-lean-lines.csv")
+          with csv_path.open("w", encoding="utf-8", newline="") as handle:
+              writer = csv.DictWriter(
+                  handle,
+                  fieldnames=[
+                      "branch",
+                      "commit",
+                      "lean_files",
+                      "lean_lines",
+                      "extraction_sieve_files",
+                      "extraction_sieve_lines",
+                      "gitlinks",
+                  ],
+                  extrasaction="ignore",
+                  lineterminator="\n",
+              )
+              writer.writeheader()
+              writer.writerows(rows)
+
+          json_path = Path("branch-wide-lean-lines.json")
+          json_path.write_text(
+              json.dumps(report, indent=2, sort_keys=True) + "\n",
+              encoding="utf-8",
+          )
+
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+          if not summary_path:
+              raise RuntimeError("GITHUB_STEP_SUMMARY is unavailable")
+
+          with Path(summary_path).open("a", encoding="utf-8") as summary:
+              summary.write("# Branch-wide Lean line count\n\n")
+              summary.write(
+                  "Counts physical lines in tracked `.lean` blobs owned by each "
+                  "Mathbook branch. Pinned submodule contents are not traversed; "
+                  "their gitlinks are counted separately.\n\n"
+              )
+              summary.write(f"- Branches: **{aggregate['branches']}**\n")
+              summary.write(
+                  "- Branch-summed Lean files: "
+                  f"**{aggregate['branch_summed_lean_files']}**\n"
+              )
+              summary.write(
+                  "- Branch-summed Lean lines: "
+                  f"**{aggregate['branch_summed_lean_lines']}**\n"
+              )
+              summary.write(
+                  "- Branch-summed extraction-sieve lines: "
+                  f"**{aggregate['branch_summed_extraction_sieve_lines']}**\n"
+              )
+              summary.write(
+                  "- Unique Lean blobs / lines: "
+                  f"**{aggregate['unique_lean_blobs']} / "
+                  f"{aggregate['unique_lean_blob_lines']}**\n"
+              )
+              summary.write(f"- Gitlinks: **{aggregate['gitlinks']}**\n\n")
+              summary.write(
+                  "| Branch | Tip | Lean files | Lean lines | "
+                  "Sieve files | Sieve lines | Gitlinks |\n"
+              )
+              summary.write(
+                  "|---|---:|---:|---:|---:|---:|---:|\n"
+              )
+              for row in rows:
+                  branch = str(row["branch"]).replace("|", "\\|")
+                  commit = str(row["commit"])
+                  summary.write(
+                      f"| `{branch}` | `{commit[:12]}` | "
+                      f"{row['lean_files']} | {row['lean_lines']} | "
+                      f"{row['extraction_sieve_files']} | "
+                      f"{row['extraction_sieve_lines']} | "
+                      f"{row['gitlinks']} |\n"
+                  )
+
+          print(json.dumps(aggregate, indent=2, sort_keys=True))
+          PY
+
+      - name: Upload the branch-wide count
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: branch-wide-lean-lines-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            branch-wide-lean-lines.csv
+            branch-wide-lean-lines.json
+          if-no-files-found: error
+          retention-days: 90
