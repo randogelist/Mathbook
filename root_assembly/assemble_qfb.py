@@ -15,6 +15,9 @@ SUB = ROOT / "submodule"
 PIN = PLAN["source"]["commit"]
 PREFIX = {"QuasiFeffermanB": "Quasi-Fefferman-B",
           "SingularClosure": "regularity-B-assembly/Singular-Axiomatic-closure"}
+FOUNDATION_PREFIXES = frozenset(("Mathlib", "Init", "Lean", "Std", "Batteries",
+                                 "Aesop", "Qq", "ProofWidgets", "Plausible",
+                                 "LeanSearchClient", "ImportGraph", "Cli"))
 ID = re.compile(r"[A-Za-z_][A-Za-z0-9_]*(?:\.[A-Za-z_][A-Za-z0-9_]*)*")
 IMPORT = re.compile(r"^\s*(?:(?:public|private|meta)\s+)*import\s+(.+?)\s*$")
 
@@ -119,7 +122,10 @@ def main():
         deps,body,masked=split_header(raw.decode("utf-8","strict"))
         for m in deps:
             if m.split(".")[0] in PREFIX:visit(m)
-            else:external.add(m)
+            else:
+                require(m.split(".")[0] in FOUNDATION_PREFIXES,
+                        "UNAPPROVED_EXTERNAL_IMPORT " + m)
+                external.add(m)
         # Module-bound private names, environment extensions, local instances,
         # namespaces and attributes may change when flattened. Report for review.
         for feature,pattern in {
@@ -140,7 +146,7 @@ def main():
     # Preserve each original module's local option/open context in a section.
     # This is intentionally a candidate; only Netcup elaboration + exact audit
     # can certify preservation. Never substitute a weaker conditional theorem.
-    parts=["/-! UNVERIFIED QFB ROOT ASSEMBLY. Pinned Methlib "+PIN+
+    parts=["/- UNVERIFIED QFB ROOT ASSEMBLY. Pinned Methlib "+PIN+
            ". Static candidate only; requires independent Netcup audit. -/\n"]
     parts.extend("import "+m+"\n" for m in sorted(external))
     for row in ordered:
